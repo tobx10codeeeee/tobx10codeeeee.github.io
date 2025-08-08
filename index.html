@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Autenticación</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="auth-container">
+        <!-- Formulario de Login -->
+        <div id="loginSection">
+            <h1>Iniciar Sesión</h1>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginUsername">Usuario</label>
+                    <input type="text" id="loginUsername" name="username" required>
+                    <div class="requirements">Mínimo 6 letras y 1 número</div>
+                    <div class="error-message" id="loginUsernameError"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="loginPassword">Contraseña</label>
+                    <input type="password" id="loginPassword" name="password" required>
+                    <div class="requirements">Mínimo 1 especial, 7 alfanuméricos y 1 mayúscula</div>
+                    <div class="error-message" id="loginPasswordError"></div>
+                </div>
+                
+                <div class="info-message" id="loginAttemptsInfo"></div>
+                <div class="lockout-message" id="loginLockoutMessage"></div>
+                
+                <button type="submit" id="loginSubmitBtn">Ingresar</button>
+            </form>
+            
+            <div class="switch-form">
+                ¿No tienes una cuenta? <a id="showRegister">Regístrate</a>
+            </div>
+        </div>
+        
+        <!-- Formulario de Registro -->
+        <div id="registerSection" class="hidden">
+            <h1>Registrar Cuenta</h1>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="registerFirstName">Nombre</label>
+                    <input type="text" id="registerFirstName" name="firstName" required>
+                    <div class="error-message" id="registerFirstNameError"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="registerLastName">Apellido</label>
+                    <input type="text" id="registerLastName" name="lastName" required>
+                    <div class="error-message" id="registerLastNameError"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="registerUsername">Usuario</label>
+                    <input type="text" id="registerUsername" name="username" required>
+                    <div class="requirements">Mínimo 6 letras y 1 número</div>
+                    <div class="error-message" id="registerUsernameError"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="registerPassword">Contraseña</label>
+                    <input type="password" id="registerPassword" name="password" required>
+                    <div class="requirements">Mínimo 1 especial, 7 alfanuméricos y 1 mayúscula</div>
+                    <div class="error-message" id="registerPasswordError"></div>
+                </div>
+                
+                <div class="info-message" id="registerSuccessMessage"></div>
+                
+                <button type="submit" id="registerSubmitBtn">Registrarse</button>
+            </form>
+            
+            <div class="switch-form">
+                ¿Ya tienes una cuenta? <a id="showLogin">Inicia sesión</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
